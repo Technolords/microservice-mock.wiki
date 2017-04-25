@@ -12,7 +12,8 @@ The image below provides an use case overview, showing actors and systems (inter
 ![Overview](https://github.com/Technolords/microservice-mock/blob/master/github/images/use-case-overview.png)
 
 ### Roles
-The overview above shows some actors, and the table below explains these.
+The overview above shows some actors, and the table below explains these. With system is meant
+any application that is in need of a web service.
 
 Actor | Explanation
 ------|------------
