@@ -3,7 +3,7 @@
 #### Index
 - [Overview](Use-cases#overview)
   - [Glossary](Use-cases#glossary)
-  - Roles
+  - [Roles](Use-cases#roles)
 - Role: System
 - Role: User
 
