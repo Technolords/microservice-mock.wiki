@@ -13,5 +13,9 @@ The table below provides some short cut links (sorted by alphabet).
 
 Reference | Remarks
 ----------|--------
+Class diagrams | Todo
 [Concept](https://github.com/Technolords-net/knowledge-concepts/wiki/Concept-Mock-service) | Reference to the original concept (link to private GitHub project)
+Research | Todo
+Requirements | Todo
+Sequence diagrams | Todo
 [Use cases](Use-cases) | The use cases associated with the concept (this wiki)
