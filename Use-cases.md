@@ -17,9 +17,11 @@ any application that is in need of a web service.
 
 Actor | Explanation
 ------|------------
-User | The end user making API calls (requests) to the Mock to execute a command.
-System | A system that makes API calls (requests) to get a (simulated) response.
+User | An end user that males API calls to execute a command.
+System | A system that makes API calls to get a response.
 
 ## Role: System
+The image below describes the use cases from the System role view point. See also requirements.
 
 ## Role: User
+The image below describes the use cases from the User role view point. See also requirements.
