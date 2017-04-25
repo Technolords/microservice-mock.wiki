@@ -25,5 +25,7 @@ System | A system that makes API calls to get a response.
 ## Role: System
 The image below describes the use cases from the System role view point. See also requirements.
 
+![](https://github.com/Technolords/microservice-mock/blob/master/github/images/use-case-role-system.png)
+
 ## Role: User
 The image below describes the use cases from the User role view point. See also requirements.
