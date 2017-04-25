@@ -5,7 +5,7 @@
   - [Glossary](Use-cases#glossary)
   - [Roles](Use-cases#roles)
 - [Role: System](Use-cases#role-system)
-- Role: User
+- [Role: User](Use-cases#role-user)
 
 ## Overview
 The image below provides an use case overview, showing actors and systems (interaction).
