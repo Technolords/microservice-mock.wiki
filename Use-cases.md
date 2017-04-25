@@ -4,7 +4,7 @@
 - [Overview](Use-cases#overview)
   - [Glossary](Use-cases#glossary)
   - [Roles](Use-cases#roles)
-- Role: System
+- [Role: System](Use-cases#role-system)
 - Role: User
 
 ## Overview
