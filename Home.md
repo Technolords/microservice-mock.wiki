@@ -1,7 +1,7 @@
 Mock Micro-service
 
 #### Index
-- Introduction
+- [Introduction](https://github.com/Technolords/microservice-mock/wiki#introduction)
 - References
 
 ## Introduction
