@@ -6,7 +6,7 @@
 
 ## Introduction
 The micro service is capable of simulating responses of web services, where it's behaviour is fully configurable.
-Which means, the responses (like format and content-type, but also the http status code) including error or delayed scenario's.
+Which means, the responses like format and content-type, but also the http status code including error and/or delayed use cases.
 
 ## References
 The table below provides some short cut links (sorted by alphabet).
