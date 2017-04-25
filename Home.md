@@ -1,4 +1,4 @@
-# Mock Micro-service
+# Mock
 
 #### Index
 - [Introduction](https://github.com/Technolords/microservice-mock/wiki#introduction)
