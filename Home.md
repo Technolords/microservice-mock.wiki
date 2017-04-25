@@ -13,3 +13,4 @@ The table below provides some short cut links (sorted by alphabet).
 
 Reference | Remarks
 ----------|--------
+[Use cases](Use-cases) | The use cases associated with the concept (this wiki)
