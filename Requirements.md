@@ -7,7 +7,7 @@ Back to [home](https://github.com/Technolords/microservice-mock/wiki)
 - [Glossary](Requirements#glossary)
 - [Role: System](Requirements#role-system)
 - [Role: User](Requirements#role-user)
-- Data: properties file
+- [Data: properties file](Requirements#data-properties-file)
 - [Data: configuration file](Requirements#data-configuration-file)
 - [Data: response file](Requirements#data-response-file)
 - [References](Requirements#references)
