@@ -60,12 +60,27 @@ See also [use case](Use-cases#role-system)
   </tr>
   <tr>
     <td width="10%"></td>
+    <td colspan="2">&lt;initialize> = deploy REST operations when configuration file is valid</td>
+    <td>SYS-1.2</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
     <td colspan="2">&lt;configuration file> = see definition <a href="https://github.com/Technolords/microservice-mock/wiki/Requirements#data-configuration-file">here</a></td>
     <td>CONFIG-1, STORE-2, STORE-3</td>
   </tr>
   <tr>
-    <td colspan="3">The system should provide a <REST API> after it starts</td>
+    <td colspan="3">The system should provide a &lt;REST API> after it starts</td>
     <td>SYS-2</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;REST API> = support of specific commands</td>
+    <td>SYS-2.1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;REST API> = SYS-1.2</td>
+    <td>SYS-2.2</td>
   </tr>
 </table>
 
