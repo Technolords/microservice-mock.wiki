@@ -7,6 +7,8 @@ Back to [home](https://github.com/Technolords/microservice-mock/wiki)
 - [Glossary](Requirements#glossary)
 - [Role: System](Requirements#role-system)
 - [Role: User](Requirements#role-user)
+- [Data: configuration file](Requirements#data-configuration-file)
+- [Data: response file]()
 - [References](Requirements#references)
 
 ## Introduction
@@ -58,7 +60,7 @@ See also [use case](Use-cases#role-system)
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="2">&lt;configuration file> = see definition <a href="https://github.com/Technolords-net/microservice-password-manager/wiki/Requirements#data-store-file">here</a></td>
+    <td colspan="2">&lt;configuration file> = see definition <a href="https://github.com/Technolords/microservice-mock/wiki/Requirements#data-configuration-file">here</a></td>
     <td>CONFIG-1, STORE-2, STORE-3</td>
   </tr>
   <tr>
