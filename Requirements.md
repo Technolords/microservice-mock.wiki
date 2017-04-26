@@ -24,8 +24,58 @@ SMART | Means: Specific, Measurable, Attainable, Relevant and Time-bound. See al
 ## Role: System
 See also [use case](Use-cases#role-system)
 
+<table>
+  <tr>
+    <th colspan="3">Functional requirements</th>
+    <th>Reference</th>
+  </tr>
+  <tr>
+    <td colspan="3">The system should be able to &lt;initialize> with a local &lt;configuration file> when it starts</td>
+    <td>SYS-1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;initialize> = &lt;validate> against a &lt;well defined format></td>
+    <td>SYS-1.1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td>&lt;validate> = abort start when configuration file is not valid</td>
+    <td>SYS-1.1.1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td>&lt;well defined format> = schema specification, also known as XSD</td>
+    <td>SYS-1.1.2</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td>&lt;well defined format> = bundled within micro service as static reference</td>
+    <td>SYS-1.1.3</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;configuration file> = see definition <a href="https://github.com/Technolords-net/microservice-password-manager/wiki/Requirements#data-store-file">here</a></td>
+    <td>CONFIG-1, STORE-2, STORE-3</td>
+  </tr>
+  <tr>
+    <td colspan="3">The system should provide a <REST API> after it starts</td>
+    <td>SYS-2</td>
+  </tr>
+</table>
+
 ## Role: User
 See also [use case](Use-cases#role-user)
+
+<table>
+  <tr>
+    <th colspan="3">Functional requirements</th>
+    <th>Reference</th>
+  </tr>
+</table>
 
 ## References
 The following reference are noteworthy, ordered by alphabet:
