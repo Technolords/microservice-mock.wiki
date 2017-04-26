@@ -4,7 +4,7 @@ Back to [home](https://github.com/Technolords/microservice-mock/wiki)
 
 #### Index
 - [Introduction](Requirements#introduction)
-- Glossary
+- [Glossary](Requirements#glossary)
 - Role: System
 - Role: User
 - References
