@@ -66,7 +66,7 @@ See also [use case](Use-cases#role-system)
   <tr>
     <td width="10%"></td>
     <td colspan="2">&lt;configuration file> = see definition <a href="https://github.com/Technolords/microservice-mock/wiki/Requirements#data-configuration-file">here</a></td>
-    <td>CONFIG-1, STORE-2, STORE-3</td>
+    <td>CONFIG-1</td>
   </tr>
   <tr>
     <td colspan="3">The system should provide a &lt;REST API> after it starts</td>
@@ -74,12 +74,12 @@ See also [use case](Use-cases#role-system)
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="2">&lt;REST API> = support of specific commands</td>
+    <td colspan="2">&lt;REST API> = contains a command operation</td>
     <td>SYS-2.1</td>
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="2">&lt;REST API> = SYS-1.2</td>
+    <td colspan="2">&lt;REST API> = contains all configured operations, see SYS-1.2</td>
     <td>SYS-2.2</td>
   </tr>
 </table>
@@ -95,6 +95,68 @@ See also [use case](Use-cases#role-user)
 </table>
 
 ## Data: configuration file
+
+Reference | Requirement
+----------|------------
+SYS-1 | The system should be able to initialize with a local &lt;configuration file> when it starts
+
+<table>
+  <tr>
+    <th colspan="4">Functional requirements</th>
+    <th>Reference</th>
+  </tr>
+  <tr>
+    <td colspan="4">&lt;configuration file> = configurable file name and location</td>
+    <td>CONFIG-1</td>
+  </tr>
+  <tr>
+    <td colspan="4">&lt;configuration file> = XML file with &lt;single> and &lt;grouped> &lt;configuration definition>s</td>
+    <td>CONFIG-2</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="3">&lt;configuration definition> = contains a HTTP &lt;request type></td>
+    <td>CONFIG-2.1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td colspan="2">&lt;request type> = GET, POST, PUT, DELETE, ...</td>
+    <td>CONFIG-2.1.1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="3">&lt;configuration definition> = contains an &lt;URI> to bind the REST API on</td>
+    <td>CONFIG-2.2</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td colspan="2">&lt;URI> = a path starting with a forward slash, i.e. '/', such as /test/1</td>
+    <td>CONFIG-2.2.1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td colspan="2">&lt;URI> = may contain wildcards. i.e. '*', such as /test/*</td>
+    <td>CONFIG-2.2.2</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="3">&lt;single> = contains a &lt;resource definition> that represents the response associated with the URI</td>
+    <td>CONFIG-2.3</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="3">&lt;grouped> = may contain &lt;namespaces></td>
+    <td>CONFIG-2.3</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="3">&lt;grouped> = contains a list of entries with a &lt;matcher> and a resource definition per entry</td>
+    <td>CONFIG-2.3</td>
+  </tr>
+</table>
 
 ## Data: response file
 
