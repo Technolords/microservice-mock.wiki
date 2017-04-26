@@ -7,7 +7,7 @@ Back to [home](https://github.com/Technolords/microservice-mock/wiki)
 - [Glossary](Requirements#glossary)
 - [Role: System](Requirements#role-system)
 - [Role: User](Requirements#role-user)
-- References
+- [References](Requirements#references)
 
 ## Introduction
 The requirements are written according the SMART notation.
