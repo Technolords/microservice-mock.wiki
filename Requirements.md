@@ -7,6 +7,7 @@ Back to [home](https://github.com/Technolords/microservice-mock/wiki)
 - [Glossary](Requirements#glossary)
 - [Role: System](Requirements#role-system)
 - [Role: User](Requirements#role-user)
+- Data: properties file
 - [Data: configuration file](Requirements#data-configuration-file)
 - [Data: response file](Requirements#data-response-file)
 - [References](Requirements#references)
@@ -94,6 +95,8 @@ See also [use case](Use-cases#role-user)
   </tr>
 </table>
 
+## Data: properties file
+
 ## Data: configuration file
 
 Reference | Requirement
@@ -145,6 +148,45 @@ SYS-1 | The system should be able to initialize with a local &lt;configuration f
     <td width="10%"></td>
     <td colspan="3">&lt;single> = contains a &lt;resource definition> that represents the response associated with the URI</td>
     <td>CONFIG-2.3</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td colspan="2">&lt;resource definition> = relative path to a resource file containing the verbatim response</td>
+    <td>CONFIG-2.3.1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td colspan="2">&lt;resource definition> = may contain a &lt;delay> configuration</td>
+    <td>CONFIG-2.3.2</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td>&lt;delay> = in milli seconds</td>
+    <td>CONFIG-2.3.2.1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td colspan="2">&lt;resource definition> = may contain a &lt;error> configuration</td>
+    <td>CONFIG-2.3.3</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td>&lt;error> = contains error rate in percentage</td>
+    <td>CONFIG-2.3.3.1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td>&lt;error> = contains error code (HTTP status such as 500, 404, ...)</td>
+    <td>CONFIG-2.3.3.2</td>
   </tr>
   <tr>
     <td width="10%"></td>
