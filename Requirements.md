@@ -77,6 +77,10 @@ See also [use case](Use-cases#role-user)
   </tr>
 </table>
 
+## Data: configuration file
+
+## Data: response file
+
 ## References
 The following reference are noteworthy, ordered by alphabet:
 
