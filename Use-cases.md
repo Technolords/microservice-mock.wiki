@@ -23,7 +23,7 @@ User | An end user that males API calls to execute a command.
 System | A system that makes API calls to get a response.
 
 ## Role: System
-The image below describes the use cases from the System role view point. See also requirements.
+The image below describes the use cases from the System role view point. See also [requirements](Requirements#role-system).
 
 ![Role system](https://github.com/Technolords/microservice-mock/blob/master/github/images/use-case-role-system.png)
 
