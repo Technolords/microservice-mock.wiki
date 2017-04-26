@@ -149,12 +149,44 @@ SYS-1 | The system should be able to initialize with a local &lt;configuration f
   <tr>
     <td width="10%"></td>
     <td colspan="3">&lt;grouped> = may contain &lt;namespaces></td>
-    <td>CONFIG-2.3</td>
+    <td>CONFIG-2.4</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td colspan="2">&lt;namespaces> = a &lt;namespace> is typically used in XML files</td>
+    <td>CONFIG-2.4.1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td>&lt;namespace> = contains a prefix</td>
+    <td>CONFIG-2.4.1.1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td>&lt;namespace> = contains a URL</td>
+    <td>CONFIG-2.4.1.2</td>
   </tr>
   <tr>
     <td width="10%"></td>
     <td colspan="3">&lt;grouped> = contains a list of entries with a &lt;matcher> and a resource definition per entry</td>
-    <td>CONFIG-2.3</td>
+    <td>CONFIG-2.5</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td colspan="2">&lt;matcher> = xpath expression when the body is in XML format</td>
+    <td>CONFIG-2.5.1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td colspan="2">&lt;matcher> = jsonpath expression when the body is in Json format</td>
+    <td>CONFIG-2.5.2</td>
   </tr>
 </table>
 
