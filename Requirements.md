@@ -141,14 +141,34 @@ See also [use case](Use-cases#role-system)
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="2">&lt;response> = stream content of a &lt;resource file></td>
+    <td colspan="2">&lt;response> = stream content from a &lt;resource file> when it is not cached</td>
     <td>SYS-4.1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;response> = added to cache when it is not cached</td>
+    <td>SYS-4.2</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;response> = stream content from cache when it is cached</td>
+    <td>SYS-4.3</td>
   </tr>
   <tr>
     <td width="10%"></td>
     <td width="10%"></td>
     <td>&lt;resource file> = see definition <a href="https://github.com/Technolords/microservice-mock/wiki/Requirements#data-resource-file">here</a></td>
     <td>RESOURCE-1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;match> = exactly the same as the configured URI when it does not contain a wild card</td>
+    <td>SYS-4.4</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;match> = matches the regular expression when it does contain a wild card</td>
+    <td>SYS-4.5</td>
   </tr>
 </table>
 
