@@ -132,7 +132,7 @@ See also [use case](Use-cases#role-system)
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="2">&lt;REST API> = contains all configured operations, see SYS-1.2</td>
+    <td colspan="2">&lt;REST API> = contains all configured operations, see SYS-2.2</td>
     <td>SYS-3.2</td>
   </tr>
   <tr>
