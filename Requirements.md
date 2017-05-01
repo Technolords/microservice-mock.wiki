@@ -162,12 +162,12 @@ See also [use case](Use-cases#role-system)
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="2">&lt;match> = exactly the same as the configured URI when it does not contain a wild card</td>
+    <td colspan="2">&lt;match> = exactly the same as the configured URI when it does not contain a wild card, see CONFIG-2.2.1</td>
     <td>SYS-4.4</td>
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="2">&lt;match> = matches the regular expression when it does contain a wild card</td>
+    <td colspan="2">&lt;match> = matches the regular expression when it does contain a wild card, see CONFIG-2.2.2</td>
     <td>SYS-4.5</td>
   </tr>
   <tr>
