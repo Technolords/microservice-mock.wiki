@@ -173,7 +173,7 @@ See also [use case](Use-cases#role-system)
   <tr>
     <td width="10%"></td>
     <td width="10%"></td>
-    <td>&lt;generate an error> = when error rate is smaller or equal than generated random number</td>
+    <td>&lt;generate an error> = when error rate is smaller or equal than the generated random number</td>
     <td>SYS-4.5.1</td>
   </tr>
   <tr>
@@ -213,8 +213,28 @@ See also [use case](Use-cases#role-system)
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="2">&lt;command> = x</td>
+    <td colspan="2">&lt;command> = config, which will re-configure the running instance with the provided value. The value represents a path to the configuration file. See CONFIG-1</td>
     <td>SYS-5.3</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;command> = log, which will re-configure the verbosity of the logging framework used. The value can be: ERROR, WARN, INFO, DEBUG or OFF</td>
+    <td>SYS-5.4</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;command> = stats, which will report the statistics gathered by the used web container. The stats will be reported in HTML format when the value is equal to html</td>
+    <td>SYS-5.5</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;command> = reset, which will reset the statistics</td>
+    <td>SYS-5.6</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;command> = stop, which will terminate the mock service</td>
+    <td>SYS-5.7</td>
   </tr>
 </table>
 
