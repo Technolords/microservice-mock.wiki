@@ -49,8 +49,28 @@ See also [use case](Use-cases#role-system)
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="2">&lt;parameter> = x</td>
+    <td colspan="2">&lt;parameter> = config (key), where it's value represents a path to a configuration file. If this value is not provided, the micro service will fall back to it's internal configuration for demo purposes.</td>
     <td>SYS-1.3</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;parameter> = props (key), where it's value represents a path to a properties file. This key is optional.</td>
+    <td>SYS-1.4</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;parameter> = data (key), where it's value represents a path to a data folder, where all the resources reside for the responses. If this value is not provided, the micro service will fall back to it's internal resources for demo purposes.</td>
+    <td>SYS-1.5</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;parameter> = port (key), where it's value represents the port number the micro service will be listening to.</td>
+    <td>SYS-1.6</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;parameter> = log4j.configurationFile (key), where it's value represents a path to a log4j confoguration file. This key is optional, and when omitted the micro service will fall back to an embedded configuration file.</td>
+    <td>SYS-1.7</td>
   </tr>
   <tr>
     <td colspan="3">The system should be able to &lt;initialize> with a local &lt;configuration file> when it starts</td>
