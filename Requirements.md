@@ -21,6 +21,7 @@ The table below explains the glossary used in the requirements.
 Term | Explanation
 -----|------------
 API | Stands for Application Programming Interface, a good API makes it easier to develop a computer program by providing all the building blocks, which are then put together by the programmer. See also [wikipedia](https://en.wikipedia.org/wiki/Application_programming_interface).
+JVM | The Java Virtual Machine. See also [wikipedia](https://en.wikipedia.org/wiki/Java_virtual_machine).
 REST | In a RESTful Web service, requests made to a resource's URI will elicit a response that may be in XML, HTML, JSON or some other defined format. See also [wikipedia](https://en.wikipedia.org/wiki/Representational_state_transfer).
 SMART | Means: Specific, Measurable, Attainable, Relevant and Time-bound. See also [wikipedia](https://en.wikipedia.org/wiki/SMART_criteria).
 
@@ -33,36 +34,51 @@ See also [use case](Use-cases#role-system)
     <th>Reference</th>
   </tr>
   <tr>
-    <td colspan="3">The system should be able to &lt;initialize> with a local &lt;configuration file> when it starts</td>
+    <td colspan="3">The system should be able to &lt;recognize> runtime &lt;parameters> when it starts</td>
     <td>SYS-1</td>
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="2">&lt;initialize> = &lt;validate> against a &lt;well defined format></td>
+    <td colspan="2">&lt;recognize> = provided as -D argument for the JVM</td>
     <td>SYS-1.1</td>
+  </tr>
+  <tr>
+    <td colspan="3">The system should be able to &lt;initialize> with a local &lt;configuration file> when it starts</td>
+    <td>SYS-2</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;initialize> = &lt;validate> against a &lt;well defined format></td>
+    <td>SYS-2.1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td>&lt;validate> = abort start when configuration file is not present</td>
+    <td>SYS-2.1.1</td>
   </tr>
   <tr>
     <td width="10%"></td>
     <td width="10%"></td>
     <td>&lt;validate> = abort start when configuration file is not valid</td>
-    <td>SYS-1.1.1</td>
+    <td>SYS-2.1.2</td>
   </tr>
   <tr>
     <td width="10%"></td>
     <td width="10%"></td>
     <td>&lt;well defined format> = schema specification, also known as XSD</td>
-    <td>SYS-1.1.2</td>
+    <td>SYS-2.1.3</td>
   </tr>
   <tr>
     <td width="10%"></td>
     <td width="10%"></td>
     <td>&lt;well defined format> = bundled within micro service as static reference</td>
-    <td>SYS-1.1.3</td>
+    <td>SYS-2.1.4</td>
   </tr>
   <tr>
     <td width="10%"></td>
     <td colspan="2">&lt;initialize> = deploy REST operations when configuration file is valid</td>
-    <td>SYS-1.2</td>
+    <td>SYS-2.2</td>
   </tr>
   <tr>
     <td width="10%"></td>
@@ -71,17 +87,17 @@ See also [use case](Use-cases#role-system)
   </tr>
   <tr>
     <td colspan="3">The system should provide a &lt;REST API> after it starts</td>
-    <td>SYS-2</td>
+    <td>SYS-3</td>
   </tr>
   <tr>
     <td width="10%"></td>
     <td colspan="2">&lt;REST API> = contains a command operation</td>
-    <td>SYS-2.1</td>
+    <td>SYS-3.1</td>
   </tr>
   <tr>
     <td width="10%"></td>
     <td colspan="2">&lt;REST API> = contains all configured operations, see SYS-1.2</td>
-    <td>SYS-2.2</td>
+    <td>SYS-3.2</td>
   </tr>
 </table>
 
