@@ -269,23 +269,23 @@ SYS-1.2 | &lt;recognize> = provided as key value pair in a &lt;properties file>.
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="3">&lt;key> = port</td>
+    <td colspan="3">&lt;key> = port, see also SYS-1.6</td>
     <td>PROP-2.1</td>
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="3">&lt;key> = config</td>
+    <td colspan="3">&lt;key> = config, see also SYS-1.4</td>
     <td>PROP-2.2</td>
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="3">&lt;key> = data</td>
-    <td>PROP-2.2</td>
+    <td colspan="3">&lt;key> = data, see also SYS-1.5</td>
+    <td>PROP-2.3</td>
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="3">&lt;key> = log4j.configurationFile</td>
-    <td>PROP-2.2</td>
+    <td colspan="3">&lt;key> = log4j.configurationFile, see also SYS-1.7</td>
+    <td>PROP-2.4</td>
   </tr>
 </table>
 
