@@ -173,7 +173,7 @@ See also [use case](Use-cases#role-system)
   <tr>
     <td width="10%"></td>
     <td width="10%"></td>
-    <td>&lt;generate an error> = when error rate is smaller or equal than the generated random number</td>
+    <td>&lt;generate an error> = when error rate is smaller or equal than the generated random number (1-100). See also CONFIG-2.3.3.1</td>
     <td>SYS-4.5.1</td>
   </tr>
   <tr>
