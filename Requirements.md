@@ -44,8 +44,14 @@ See also [use case](Use-cases#role-system)
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="2">&lt;recognize> = provided as key value pair in a properties file. This value will override any value provided as -D</td>
+    <td colspan="2">&lt;recognize> = provided as key value pair in a &lt;properties file>. This value will override any value provided as -D</td>
     <td>SYS-1.2</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td>&lt;properties file> = see definition <a href="https://github.com/Technolords/microservice-mock/wiki/Requirements#data-properties-file">here</a></td>
+    <td>SYS-2.1.1</td>
   </tr>
   <tr>
     <td width="10%"></td>
