@@ -179,7 +179,7 @@ See also [use case](Use-cases#role-system)
   <tr>
     <td width="10%"></td>
     <td width="10%"></td>
-    <td>&lt;generate an error> = respecting error code, see CONFIG-2.4.3.2</td>
+    <td>&lt;generate an error> = respecting error code, see CONFIG-2.3.3.2</td>
     <td>SYS-4.5.2</td>
   </tr>
   <tr>
