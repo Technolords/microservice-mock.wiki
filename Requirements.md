@@ -55,12 +55,12 @@ See also [use case](Use-cases#role-system)
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="2">&lt;parameter> = config (key), where it's value represents a path to a configuration file. If this value is not provided, the micro service will fall back to it's internal configuration for demo purposes.</td>
+    <td colspan="2">&lt;parameter> = props (key), where it's value represents a path to a properties file. This key is optional.</td>
     <td>SYS-1.3</td>
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="2">&lt;parameter> = props (key), where it's value represents a path to a properties file. This key is optional.</td>
+    <td colspan="2">&lt;parameter> = config (key), where it's value represents a path to a configuration file. If this value is not provided, the micro service will fall back to it's internal configuration for demo purposes.</td>
     <td>SYS-1.4</td>
   </tr>
   <tr>
