@@ -170,6 +170,30 @@ See also [use case](Use-cases#role-system)
     <td colspan="2">&lt;match> = matches the regular expression when it does contain a wild card</td>
     <td>SYS-4.5</td>
   </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;match> = URI is not equals to /mock/cmd as that is reserved for handling commands</td>
+    <td>SYS-4.5</td>
+  </tr>
+  <tr>
+    <td colspan="3">The system should execute a &lt;command> when it finds a &lt;match></td>
+    <td>SYS-5</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;match> = URI is equals to /mock/cmd as that is reserved for handling commands</td>
+    <td>SYS-5.1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;match> = URI contains request query parameter (i.e. ?key=value)</td>
+    <td>SYS-5.2</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;command> = x</td>
+    <td>SYS-5.3</td>
+  </tr>
 </table>
 
 ## Role: User
