@@ -146,6 +146,12 @@ See also [use case](Use-cases#role-system)
   </tr>
   <tr>
     <td width="10%"></td>
+    <td width="10%"></td>
+    <td>&lt;resource file> = see definition <a href="https://github.com/Technolords/microservice-mock/wiki/Requirements#data-resource-file">here</a></td>
+    <td>RESOURCE-1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
     <td colspan="2">&lt;response> = added to cache when it is not cached</td>
     <td>SYS-4.2</td>
   </tr>
@@ -153,12 +159,6 @@ See also [use case](Use-cases#role-system)
     <td width="10%"></td>
     <td colspan="2">&lt;response> = stream content from cache when it is cached</td>
     <td>SYS-4.3</td>
-  </tr>
-  <tr>
-    <td width="10%"></td>
-    <td width="10%"></td>
-    <td>&lt;resource file> = see definition <a href="https://github.com/Technolords/microservice-mock/wiki/Requirements#data-resource-file">here</a></td>
-    <td>RESOURCE-1</td>
   </tr>
   <tr>
     <td width="10%"></td>
