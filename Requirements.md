@@ -44,7 +44,7 @@ See also [use case](Use-cases#role-system)
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="2">&lt;recognize> = provided as key value pair in a &lt;properties file>. This value will override any value provided as -D</td>
+    <td colspan="2">&lt;recognize> = provided as key value pair in a &lt;properties file>. This value will override any value provided as -D (see also SYS-1.1)</td>
     <td>SYS-1.2</td>
   </tr>
   <tr>
@@ -75,7 +75,7 @@ See also [use case](Use-cases#role-system)
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="2">&lt;parameter> = log4j.configurationFile (key), where it's value represents a path to a log4j confoguration file. This key is optional, and when omitted the micro service will fall back to an embedded configuration file.</td>
+    <td colspan="2">&lt;parameter> = log4j.configurationFile (key), where it's value represents a path to a log4j configuration file. This key is optional, and when omitted the micro service will fall back to an embedded configuration file.</td>
     <td>SYS-1.7</td>
   </tr>
   <tr>
@@ -213,7 +213,7 @@ See also [use case](Use-cases#role-user)
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="2">&lt;match> = URI is equals to /mock/cmd as that is reserved for handling commands</td>
+    <td colspan="2">&lt;match> = URI is equals to /mock/cmd as that is reserved for handling commands. See also SYS-3.1</td>
     <td>USER-1.1</td>
   </tr>
   <tr>
@@ -253,6 +253,41 @@ See also [use case](Use-cases#role-user)
 Reference | Requirement
 ----------|------------
 SYS-1.2 | &lt;recognize> = provided as key value pair in a &lt;properties file>. This value will override any value provided as -D 	
+
+<table>
+  <tr>
+    <th colspan="4">Functional requirements</th>
+    <th>Reference</th>
+  </tr>
+  <tr>
+    <td colspan="4">&lt;properties file> = configurable file name and location</td>
+    <td>PROP-1</td>
+  </tr>
+  <tr>
+    <td colspan="4">&lt;properties file> = Text file with &lt;key>-value pairs</td>
+    <td>PROP-2</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="3">&lt;key> = port</td>
+    <td>PROP-2.1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="3">&lt;key> = config</td>
+    <td>PROP-2.2</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="3">&lt;key> = data</td>
+    <td>PROP-2.2</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="3">&lt;key> = log4j.configurationFile</td>
+    <td>PROP-2.2</td>
+  </tr>
+</table>
 
 ## Data: configuration file
 
