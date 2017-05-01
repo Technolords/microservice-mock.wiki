@@ -162,18 +162,40 @@ See also [use case](Use-cases#role-system)
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="2">&lt;match> = exactly the same as the configured URI when it does not contain a wild card, see CONFIG-2.2.1</td>
+    <td colspan="2">&lt;response> = delay the streaming if configured, see CONFIG-2.3.2</td>
     <td>SYS-4.4</td>
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="2">&lt;match> = matches the regular expression when it does contain a wild card, see CONFIG-2.2.2</td>
+    <td colspan="2">&lt;response> = &lt;generate an error> if configured, see CONFIG-2.3.3</td>
     <td>SYS-4.5</td>
   </tr>
   <tr>
     <td width="10%"></td>
+    <td width="10%"></td>
+    <td>&lt;generate an error> = when error rate is smaller or equal than generated random number</td>
+    <td>SYS-4.5.1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td>&lt;generate an error> = respecting error code, see CONFIG-2.3.3.2</td>
+    <td>SYS-4.5.2</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;match> = exactly the same as the configured URI when it does not contain a wild card, see CONFIG-2.2.1</td>
+    <td>SYS-4.6</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;match> = matches the regular expression when it does contain a wild card, see CONFIG-2.2.2</td>
+    <td>SYS-4.7</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
     <td colspan="2">&lt;match> = URI is not equals to /mock/cmd as that is reserved for handling commands</td>
-    <td>SYS-4.5</td>
+    <td>SYS-4.8</td>
   </tr>
   <tr>
     <td colspan="3">The system should execute a &lt;command> when it finds a &lt;match></td>
