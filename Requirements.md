@@ -197,45 +197,6 @@ See also [use case](Use-cases#role-system)
     <td colspan="2">&lt;match> = URI is not equals to /mock/cmd as that is reserved for handling commands</td>
     <td>SYS-4.8</td>
   </tr>
-  <tr>
-    <td colspan="3">The system should execute a &lt;command> when it finds a &lt;match></td>
-    <td>SYS-5</td>
-  </tr>
-  <tr>
-    <td width="10%"></td>
-    <td colspan="2">&lt;match> = URI is equals to /mock/cmd as that is reserved for handling commands</td>
-    <td>SYS-5.1</td>
-  </tr>
-  <tr>
-    <td width="10%"></td>
-    <td colspan="2">&lt;match> = URI contains request query parameter (i.e. ?key=value)</td>
-    <td>SYS-5.2</td>
-  </tr>
-  <tr>
-    <td width="10%"></td>
-    <td colspan="2">&lt;command> = config, which will re-configure the running instance with the provided value. The value represents a path to the configuration file. See CONFIG-1</td>
-    <td>SYS-5.3</td>
-  </tr>
-  <tr>
-    <td width="10%"></td>
-    <td colspan="2">&lt;command> = log, which will re-configure the verbosity of the logging framework used. The value can be: ERROR, WARN, INFO, DEBUG or OFF</td>
-    <td>SYS-5.4</td>
-  </tr>
-  <tr>
-    <td width="10%"></td>
-    <td colspan="2">&lt;command> = stats, which will report the statistics gathered by the used web container. The stats will be reported in HTML format when the value is equal to html</td>
-    <td>SYS-5.5</td>
-  </tr>
-  <tr>
-    <td width="10%"></td>
-    <td colspan="2">&lt;command> = reset, which will reset the statistics</td>
-    <td>SYS-5.6</td>
-  </tr>
-  <tr>
-    <td width="10%"></td>
-    <td colspan="2">&lt;command> = stop, which will terminate the mock service</td>
-    <td>SYS-5.7</td>
-  </tr>
 </table>
 
 ## Role: User
@@ -245,6 +206,45 @@ See also [use case](Use-cases#role-user)
   <tr>
     <th colspan="3">Functional requirements</th>
     <th>Reference</th>
+  </tr>
+  <tr>
+    <td colspan="3">The system should execute a &lt;command> when it finds a &lt;match></td>
+    <td>USER-1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;match> = URI is equals to /mock/cmd as that is reserved for handling commands</td>
+    <td>USER-1.1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;match> = URI contains request query parameter (i.e. ?key=value)</td>
+    <td>USER-1.2</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;command> = config, which will re-configure the running instance with the provided value. The value represents a path to the configuration file. See CONFIG-1</td>
+    <td>USER-1.3</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;command> = log, which will re-configure the verbosity of the logging framework used. The value can be: ERROR, WARN, INFO, DEBUG or OFF</td>
+    <td>USER-1.4</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;command> = stats, which will report the statistics gathered by the used web container. The stats will be reported in HTML format when the value is equal to html</td>
+    <td>USER-1.5</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;command> = reset, which will reset the statistics</td>
+    <td>USER-1.6</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;command> = stop, which will terminate the mock service</td>
+    <td>USER-1.7</td>
   </tr>
 </table>
 
