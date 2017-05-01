@@ -179,23 +179,28 @@ See also [use case](Use-cases#role-system)
   <tr>
     <td width="10%"></td>
     <td width="10%"></td>
-    <td>&lt;generate an error> = respecting error code, see CONFIG-2.3.3.2</td>
+    <td>&lt;generate an error> = respecting error code, see CONFIG-2.4.3.2</td>
     <td>SYS-4.5.2</td>
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="2">&lt;match> = exactly the same as the configured URI when it does not contain a wild card, see CONFIG-2.2.1</td>
+    <td colspan="2">&lt;response> = generate custom content type when specified. See also CONFIG-2.3.4</td>
     <td>SYS-4.6</td>
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="2">&lt;match> = matches the regular expression when it does contain a wild card, see CONFIG-2.2.2</td>
+    <td colspan="2">&lt;match> = exactly the same as the configured URI when it does not contain a wild card, see CONFIG-2.2.1</td>
     <td>SYS-4.7</td>
   </tr>
   <tr>
     <td width="10%"></td>
-    <td colspan="2">&lt;match> = URI is not equals to /mock/cmd as that is reserved for handling commands</td>
+    <td colspan="2">&lt;match> = matches the regular expression when it does contain a wild card, see CONFIG-2.2.2</td>
     <td>SYS-4.8</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;match> = URI is not equals to /mock/cmd as that is reserved for handling commands</td>
+    <td>SYS-4.9</td>
   </tr>
 </table>
 
@@ -382,6 +387,19 @@ SYS-1 | The system should be able to initialize with a local &lt;configuration f
   </tr>
   <tr>
     <td width="10%"></td>
+    <td width="10%"></td>
+    <td colspan="2">&lt;resource definition> = may contain a &lt;content-type> configuration</td>
+    <td>CONFIG-2.3.4</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td>&lt;content-type> = HTTP content-type aka mime-type (such as application/json)</td>
+    <td>CONFIG-2.3.4.1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
     <td colspan="3">&lt;grouped> = may contain &lt;namespaces></td>
     <td>CONFIG-2.4</td>
   </tr>
@@ -425,6 +443,25 @@ SYS-1 | The system should be able to initialize with a local &lt;configuration f
 </table>
 
 ## Data: resource file
+
+Reference | Requirement
+----------|------------
+SYS-4.1 | &lt;response> = stream content from a &lt;resource file> when it is not cached
+
+<table>
+  <tr>
+    <th colspan="4">Functional requirements</th>
+    <th>Reference</th>
+  </tr>
+  <tr>
+    <td colspan="4">&lt;resource file> = configurable file name and location</td>
+    <td>RESOURCE-1</td>
+  </tr>
+  <tr>
+    <td colspan="4">&lt;resource file> = contains text, which can be of any type. See also SYS-4.6</td>
+    <td>RESOURCE-2</td>
+  </tr>
+</table>
 
 ## References
 The following reference are noteworthy, ordered by alphabet:
