@@ -34,13 +34,23 @@ See also [use case](Use-cases#role-system)
     <th>Reference</th>
   </tr>
   <tr>
-    <td colspan="3">The system should be able to &lt;recognize> runtime &lt;parameters> when it starts</td>
+    <td colspan="3">The system should be able to &lt;recognize> runtime &lt;parameter>s when it starts</td>
     <td>SYS-1</td>
   </tr>
   <tr>
     <td width="10%"></td>
     <td colspan="2">&lt;recognize> = provided as -D argument for the JVM</td>
     <td>SYS-1.1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;recognize> = provided as key value pair in a properties file. This value will override any value provided as -D</td>
+    <td>SYS-1.2</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;parameter> = x</td>
+    <td>SYS-1.3</td>
   </tr>
   <tr>
     <td colspan="3">The system should be able to &lt;initialize> with a local &lt;configuration file> when it starts</td>
