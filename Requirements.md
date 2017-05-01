@@ -149,6 +149,10 @@ See also [use case](Use-cases#role-user)
 
 ## Data: properties file
 
+Reference | Requirement
+----------|------------
+SYS-1.2 | &lt;recognize> = provided as key value pair in a &lt;properties file>. This value will override any value provided as -D 	
+
 ## Data: configuration file
 
 Reference | Requirement
