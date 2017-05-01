@@ -9,7 +9,7 @@ Back to [home](https://github.com/Technolords/microservice-mock/wiki)
 - [Role: User](Requirements#role-user)
 - [Data: properties file](Requirements#data-properties-file)
 - [Data: configuration file](Requirements#data-configuration-file)
-- [Data: response file](Requirements#data-response-file)
+- [Data: resource file](Requirements#data-resource-file)
 - [References](Requirements#references)
 
 ## Introduction
@@ -134,6 +134,21 @@ See also [use case](Use-cases#role-system)
     <td width="10%"></td>
     <td colspan="2">&lt;REST API> = contains all configured operations, see SYS-1.2</td>
     <td>SYS-3.2</td>
+  </tr>
+  <tr>
+    <td colspan="3">The system should provide a &lt;response> when it finds a &lt;match></td>
+    <td>SYS-4</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td colspan="2">&lt;response> = stream content of a &lt;resource file></td>
+    <td>SYS-4.1</td>
+  </tr>
+  <tr>
+    <td width="10%"></td>
+    <td width="10%"></td>
+    <td>&lt;resource file> = see definition <a href="https://github.com/Technolords/microservice-mock/wiki/Requirements#data-resource-file">here</a></td>
+    <td>RESOURCE-1</td>
   </tr>
 </table>
 
@@ -288,7 +303,7 @@ SYS-1 | The system should be able to initialize with a local &lt;configuration f
   </tr>
 </table>
 
-## Data: response file
+## Data: resource file
 
 ## References
 The following reference are noteworthy, ordered by alphabet:
