@@ -51,7 +51,7 @@ See also [use case](Use-cases#role-system)
     <td width="10%"></td>
     <td width="10%"></td>
     <td>&lt;properties file> = see definition <a href="https://github.com/Technolords/microservice-mock/wiki/Requirements#data-properties-file">here</a></td>
-    <td>SYS-2.1.1</td>
+    <td>PROP-1</td>
   </tr>
   <tr>
     <td width="10%"></td>
