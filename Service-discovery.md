@@ -9,6 +9,9 @@ Back to [home](https://github.com/Technolords/microservice-mock/wiki)
 
 ## Introduction
 
+It is possible for the micro service to auto register with a service discovery service. This requires some
+configuration.
+
 See also:
 - https://github.com/Technolords/microservice-mock/wiki/Configurations#configuration-of-service-discoveries
 
