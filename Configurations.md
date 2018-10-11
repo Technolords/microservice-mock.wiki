@@ -46,3 +46,6 @@ props | `/var/data/mock.properties` | Optional but recommended, the location of 
 ## XML
 
 ## XSD
+
+The XML will be validated against a schema, which is embedded in the jar file. For details, see here:
+- https://github.com/Technolords/microservice-mock/blob/master/src/main/resources/xsd/configurations.xsd
