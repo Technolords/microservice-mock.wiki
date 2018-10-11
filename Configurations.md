@@ -16,3 +16,6 @@ For [Docker](Installations#docker) installations there is only one way:
 - configuration files and Docker volume(s)
 
 ## Overview
+
+Property | Example value | Remarks
+---------|---------------|--------
