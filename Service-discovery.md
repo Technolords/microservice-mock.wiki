@@ -3,7 +3,7 @@ Back to [home](https://github.com/Technolords/microservice-mock/wiki)
 # Service discovery
 
 #### Index
-- Introduction
+- [Introduction](Service-discovery#introduction)
 - Consul
 - Eureka
 
