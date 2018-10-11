@@ -102,7 +102,7 @@ It is possible to register at multiple service discoveries, for example:
         </registration>
         <registration registrar="EUREKA" address="localhost" port="8080">
             <service address="192.168.10.10" port="9090" id="mock-1" name="mock-service" >
-                <!-- Renews -->
+                <!-- Health check ignored, as it renews automatically -->
             </service>
         </registration>
     </service-registrations>
