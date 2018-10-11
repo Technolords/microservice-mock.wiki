@@ -4,18 +4,35 @@ Back to [home](https://github.com/Technolords/microservice-mock/wiki)
 
 #### Index
 - [Introduction](Configurations#introduction)
+  - Properties
+  - Behaviour
 - [Overview](Configurations#overview)
 
 ## Introduction
 
-This section explains how and what can be configured. For native installations (pure [Java](Installations#java)) there are two ways:
+This section explains how and what can be configured.
+
+### Properties
+
+For native installations (pure [Java](Installations#java)) there are two ways:
 - system properties
 - configuration file (requires a single system property, namely a ref to the file)
 
 For [Docker](Installations#docker) installations there is only one way:
 - configuration files and Docker volume(s)
 
+### Behaviour
+
+This section also explains how to configure the behaviour of micro service itself.
+
 ## Overview
+
+The table below shows a list of available properties (sorted by alphabet). Note that the property needs
+a prefix of `-D` when used as system property.
 
 Property | Example value | Remarks
 ---------|---------------|--------
+config | `/var/data/mock-configuration.xml` | Optional but recommended, the location of the configuration file of the micro service
+data | `/var/data/mock` | Optional but recommended, the location of the root folder for the resource files
+port | `9999` | Optional, and defaults to 9090
+props | `/var/data/mock.properties` | Optional but recommended, the location of the properties file 
