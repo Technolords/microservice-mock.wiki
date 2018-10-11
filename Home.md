@@ -16,6 +16,7 @@ The table below provides some short cut links (sorted by alphabet).
 Reference | Remarks
 ----------|--------
 [Configurations](Configurations) | How to configure the micro service
+[Debugging](Debugging) | How to debug the micro service
 [Installations](Installations) | How to install and/or deploy the micro service
 [Logging](Logging) | How to configure logging
 [Runtime commands](Runtime-commands) | How to tweak the running instance
