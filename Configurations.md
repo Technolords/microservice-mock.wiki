@@ -47,7 +47,8 @@ props | `/var/data/mock.properties` | Optional but recommended, the location of 
 
 Basically this file defines the behaviour of the micro service, where the request URI is used to find a match.
 Based on this match, the response is generated which is defined in a text file. Note that caching is in place,
-meaning to say that for subsequent matches the file content is not read again but served from memory.
+meaning to say that for subsequent matches the file content is not read again but served from memory. This
+strategy makes the mock also ideal for performance testing.
 
 Currently supported Rest operations:
 - GET
@@ -56,6 +57,8 @@ Currently supported Rest operations:
 Regardless of operation, the resource fetching can be altered with the following attributes:
 - delay, in milli seconds (example: `<resource delay="10000">mock/sample-post2.json</resource>`)
 - error-code with error-rate, as in HTTP return code and error percentage (example: `<resource error-code="500" error-rate="50">mock/sample-post2.json</resource>`)
+
+If a request is made which does not match any url's (mappings) a 404 is returned.
 
 ### Configuration of `GET` requests
 
@@ -108,6 +111,16 @@ Note that namespaces are supported. Example:
     </configuration>
    ...
 ```
+
+... with for example the following posted message:
+
+```xml
+<sample xmlns="urn:some:reference:1.0">
+    <message id="1"/>
+</sample>
+```
+
+When the message above is posted, the content of the file 'sample-post1.json' is cached and then returned.
 
 ### Configuration of service discoveries
 
