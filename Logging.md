@@ -3,7 +3,7 @@ Back to [home](https://github.com/Technolords/microservice-mock/wiki)
 # Logging
 
 #### Index
-- Introduction
+- [Introduction](Logging#introduction)
 - Default
 - Custom
 
