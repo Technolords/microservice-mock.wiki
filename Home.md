@@ -15,6 +15,7 @@ The table below provides some short cut links (sorted by alphabet).
 
 Reference | Remarks
 ----------|--------
+[Code style](Code-style) | The code style
 [Configurations](Configurations) | How to configure the micro service
 [Debugging](Debugging) | How to debug the micro service
 [Installations](Installations) | How to install and/or deploy the micro service
