@@ -5,6 +5,11 @@ Back to [home](https://github.com/Technolords/microservice-mock/wiki)
 #### Index
 - [Introduction](Runtime-commands#introduction)
 - [Overview](Runtime-commands#overview)
+  - [Config](Runtime-commands#config)
+  - [Log](Runtime-commands#log)
+  - [Reset](Runtime-commands#reset)
+  - [Stats](Runtime-commands#stats)
+  - [Stop](Runtime-commands#stop)
 
 ## Introduction
 
