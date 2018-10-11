@@ -17,5 +17,5 @@ Reference | Remarks
 ----------|--------
 [Configurations](Configurations) | How to configure the micro service
 [Installations](Installations) | How to install and/or deploy the micro service
-[Requirements](Requirements) | The requirements.
+[Requirements](Requirements) | The functional requirements
 [Use cases](Use-cases) | The use cases associated with the concept (this wiki)
