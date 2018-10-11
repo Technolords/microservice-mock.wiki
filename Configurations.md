@@ -50,7 +50,7 @@ Based on this match, the response is generated which is defined in a text file. 
 meaning to say that for subsequent matches the file content is not read again but served from memory. This
 strategy makes the mock also ideal for performance testing.
 
-Currently supported Rest operations:
+Currently supported Http operations:
 - GET
 - POST
 
