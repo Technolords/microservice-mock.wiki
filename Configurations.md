@@ -5,15 +5,17 @@ Back to [home](https://github.com/Technolords/microservice-mock/wiki)
 #### Index
 - [Introduction](Configurations#introduction)
   - [Properties](Configurations#properties)
-  - [Behaviour](Configurations#behaviour)
 - [Properties overview](Configurations#properties-overview)
 - [XML overview](Configurations#xml-overview)
+  - Configuration of `GET` requests
   - [Configuration of service discoveries](Configurations#configuration-of-service-discoveries)
 - [XSD](Configurations#xsd)
 
 ## Introduction
 
-This section explains how and what can be configured.
+This section explains how and what can be configured:
+- properties
+- xml
 
 ### Properties
 
@@ -23,10 +25,6 @@ For native installations (pure [Java](Installations#java)) there are two ways:
 
 For [Docker](Installations#docker) installations there is only one way:
 - configuration files and Docker volume(s)
-
-### Behaviour
-
-This section also explains how to configure the behaviour of micro service itself.
 
 ## Properties overview
 
@@ -39,12 +37,38 @@ java -Dprops=/var/data/mock.properties -jar target/microservice-mock-x.y.z.jar
 
 Property | Example value | Remarks
 ---------|---------------|--------
-config | `/var/data/mock-configuration.xml` | Optional but recommended, the location of the configuration file of the micro service
-data | `/var/data/mock` | Optional but recommended, the location of the root folder for the resource files
-port | `9999` | Optional, and defaults to 9090
-props | `/var/data/mock.properties` | Optional but recommended, the location of the properties file
+config | `/var/data/mock-configuration.xml` | Optional but recommended, the location of the configuration file of the micro service. If not provided, for demo purposes, the micro service falls back on a very simple embedded variant.
+data | `/var/data/mock` | Optional but recommended, the location of the root folder for the resource files.
+port | `9999` | Optional, and defaults to 9090.
+props | `/var/data/mock.properties` | Optional but recommended, the location of the properties file.
 
 ## XML overview
+
+Basically this file defines the behaviour of the micro service, where the request URI is used to find a match.
+Based on this match, the response is generated which is defined in a text file. Note that caching is in place,
+meaning to say that for subsequent matches the file content is not read again but served from memory.
+
+Currently supported Rest operations:
+- GET
+- POST
+
+Regardless of operation, the resource fetching can be altered with the following attributes:
+
+### Configuration of `GET` requests
+
+```xml
+   ...
+    <configuration type="GET" url="/mock/get">
+        <resource>mock/sample-get.json</resource>
+    </configuration>
+    <configuration type="GET" url="/mock/*/get">
+        <resource>mock/sample-get.json</resource>
+    </configuration>
+    <configuration type="GET" url="/mock/1/get">
+        <resource>mock/sample-get.json</resource>
+    </configuration>
+    ...
+```
 
 ### Configuration of service discoveries
 
