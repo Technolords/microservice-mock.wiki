@@ -38,7 +38,7 @@ java -Dprops=/var/data/mock.properties -jar target/microservice-mock-x.y.z.jar
 Property | Example value | Remarks
 ---------|---------------|--------
 config | `/var/data/mock-configuration.xml` | Optional but recommended, the location of the configuration file of the micro service. If not provided, for demo purposes, the micro service falls back on a very simple embedded variant.
-data | `/var/data/mock` | Optional but recommended, the location of the root folder for the resource files.
+data | `/var/data/mock` | Optional but recommended, the location of the root folder for the resource files. Similar to *config* the jar comes with embedded resources to support the demo, i.e. the fall back variant.
 port | `9999` | Optional, and defaults to 9090.
 props | `/var/data/mock.properties` | Optional but recommended, the location of the properties file.
 
