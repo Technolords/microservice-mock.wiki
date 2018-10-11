@@ -44,7 +44,8 @@ performance tests in mind (i.e. no spam). The micro services uses an embedded lo
 
 It is possible to have your own log configuration, where you have full control over the format and levels. See also: https://logging.apache.org/log4j/2.x/manual/layouts.html
 
-In order to achieve this a system property must be specified on the command like:
+In order to achieve this a property must be specified. For the command line, i.e. using a system property it
+looks like:
 
 ```
 -Dlog4j.configurationFile=log4j2.xml
