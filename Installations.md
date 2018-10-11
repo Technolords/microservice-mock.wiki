@@ -25,5 +25,7 @@ of this wiki.
 
 ## Docker
 
-In this case, the micro service is wrapped in a Docker container. For more details see:
+In this case, the micro service is wrapped in a Docker container. The configuration is done by volumes and
+environment variables. For more details see:
 - https://hub.docker.com/r/technolords/mock/
+ 
