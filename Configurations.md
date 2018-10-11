@@ -8,6 +8,11 @@ Back to [home](https://github.com/Technolords/microservice-mock/wiki)
 
 ## Introduction
 
-This section explains how and what can be configured. For native installations (pure [Java](Installations#java)) there are two ways
+This section explains how and what can be configured. For native installations (pure [Java](Installations#java)) there are two ways:
+- system properties
+- configuration file (requires a single system property, namely a ref to the file)
+
+For Docker installations there is only one way:
+- configuration files and Docker volume(s)
 
 ## Overview
