@@ -7,7 +7,7 @@ Back to [home](https://github.com/Technolords/microservice-mock/wiki)
   - [Properties](Configurations#properties)
   - [Behaviour](Configurations#behaviour)
 - [Properties overview](Configurations#properties-overview)
-- XML
+- [XML](Configurations#xml)
 - XSD
 
 ## Introduction
