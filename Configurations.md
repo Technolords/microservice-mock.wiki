@@ -6,7 +6,9 @@ Back to [home](https://github.com/Technolords/microservice-mock/wiki)
 - [Introduction](Configurations#introduction)
   - [Properties](Configurations#properties)
   - [Behaviour](Configurations#behaviour)
-- [Properties overview](Configurations#overview)
+- [Properties overview](Configurations#properties-overview)
+- XML
+- XSD
 
 ## Introduction
 
@@ -39,4 +41,8 @@ Property | Example value | Remarks
 config | `/var/data/mock-configuration.xml` | Optional but recommended, the location of the configuration file of the micro service
 data | `/var/data/mock` | Optional but recommended, the location of the root folder for the resource files
 port | `9999` | Optional, and defaults to 9090
-props | `/var/data/mock.properties` | Optional but recommended, the location of the properties file 
+props | `/var/data/mock.properties` | Optional but recommended, the location of the properties file
+
+## XML
+
+## XSD
