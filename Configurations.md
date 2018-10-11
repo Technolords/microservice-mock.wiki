@@ -5,7 +5,7 @@ Back to [home](https://github.com/Technolords/microservice-mock/wiki)
 #### Index
 - [Introduction](Configurations#introduction)
   - [Properties](Configurations#properties)
-  - Behaviour
+  - [Behaviour](Configurations#behaviour)
 - [Properties overview](Configurations#overview)
 
 ## Introduction
