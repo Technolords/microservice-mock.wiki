@@ -4,8 +4,8 @@ Back to [home](https://github.com/Technolords/microservice-mock/wiki)
 
 #### Index
 - [Introduction](Service-discovery#introduction)
-- [Consul](https://github.com/Technolords/microservice-mock/wiki/Service-discovery#consul)
-- Eureka
+- [Consul](Service-discovery#consul)
+- [Eureka](Service-discovery#eureka)
 
 ## Introduction
 
