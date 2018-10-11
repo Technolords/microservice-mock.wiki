@@ -8,6 +8,7 @@ Back to [home](https://github.com/Technolords/microservice-mock/wiki)
 - [Properties overview](Configurations#properties-overview)
 - [XML overview](Configurations#xml-overview)
   - [Configuration of `GET` requests](Configurations#configuration-of-get-requests)
+  - Configuration of `POST` requests
   - [Configuration of service discoveries](Configurations#configuration-of-service-discoveries)
 - [XSD](Configurations#xsd)
 
@@ -58,6 +59,9 @@ Regardless of operation, the resource fetching can be altered with the following
 
 ### Configuration of `GET` requests
 
+Note that the configured values for the `url` attributes should be unique to avoid problems. Currently this
+is not enforced and it means the last one wins (as it overwrites the previous in memory). Example:
+
 ```xml
    ...
     <configuration type="GET" url="/mock/get">
@@ -70,6 +74,39 @@ Regardless of operation, the resource fetching can be altered with the following
         <resource>mock/sample-get.json</resource>
     </configuration>
     ...
+```
+
+### Configuration of `POST` requests
+
+This is more complex as underwater `xpath` expressions are used in order to find out what matches.
+Note that namespaces are supported. Example:
+
+```xml
+   ...
+   <configuration type="POST" url="/mock/post">
+        <namespaces>
+            <namespace prefix="technolords">urn:some:reference:1.0</namespace>
+        </namespaces>
+        <resource-groups>
+            <resource-group>
+                <xpath>/technolords:sample/technolords:message[@id = '1']</xpath>
+                <resource>mock/sample-post1.json</resource>
+            </resource-group>
+            <resource-group>
+                <xpath>/technolords:sample/technolords:message[@id = '2']</xpath>
+                <resource delay="10000">mock/sample-post2.json</resource>
+            </resource-group>
+            <resource-group>
+                <xpath>/technolords:sample/technolords:message[@id = '3']</xpath>
+                <resource error-code="206" error-rate="50">mock/sample-post3.json</resource>
+            </resource-group>
+            <resource-group>
+                <xpath>/technolords:sample/technolords:message[@id = '4']</xpath>
+                <resource content-type="text/plain">mock/sample-post4.txt</resource>
+            </resource-group>
+        </resource-groups>
+    </configuration>
+   ...
 ```
 
 ### Configuration of service discoveries
