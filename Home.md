@@ -15,6 +15,7 @@ Reference | Remarks
 ----------|--------
 Class diagrams | Todo
 [Concept](https://github.com/Technolords-net/knowledge-concepts/wiki/Concept-Mock-service) | Reference to the original concept (link to private GitHub project)
+[Installations](Installations) | How to install and/or deploy the micro service
 Research | Todo
 [Requirements](Requirements) | The requirements.
 Sequence diagrams | Todo
