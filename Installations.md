@@ -20,7 +20,8 @@ all it's dependencies. An example without any parameters looks like:
 java -jar target/microservice-mock-1.0.0.jar
 ```
 
-Obviously, use the appropriate version. For the parameters, see the [configurations](Configurations).
+Obviously, use the appropriate version. For the parameters, see the [configurations](Configurations) section
+of this wiki.
 
 ## Docker
 
