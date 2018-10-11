@@ -19,9 +19,9 @@ This section explains how and what can be configured:
 
 ### Properties
 
-For native installations (pure [Java](Installations#java)) there are two ways:
+For [Java](Installations#java) there are two ways:
 - system properties
-- configuration file (requires a single system property, namely a ref to the file)
+- configuration file (requires a single system property, namely a ref (`props`) to the file)
 
 For [Docker](Installations#docker) installations there is only one way:
 - configuration files and Docker volume(s)
@@ -53,6 +53,8 @@ Currently supported Rest operations:
 - POST
 
 Regardless of operation, the resource fetching can be altered with the following attributes:
+- delay, in milli seconds (example: `<resource delay="10000">mock/sample-post2.json</resource>`)
+- error-code with error-rate, as in HTTP return code and error percentage (example: <resource error-code="500" error-rate="50" ...)
 
 ### Configuration of `GET` requests
 
