@@ -60,6 +60,9 @@ Regardless of operation, the resource fetching can be altered with the following
 
 If a request is made which does not match any url's (mappings) a 404 is returned.
 
+The resource files, associated with the responses, are relative from the data folder specified with the *data*
+property.
+
 ### Configuration of `GET` requests
 
 Note that the configured values for the `url` attributes should be unique to avoid problems. Currently this
