@@ -3,7 +3,7 @@ Back to [home](https://github.com/Technolords/microservice-mock/wiki)
 # Code style
 
 #### Index
-- Introduction
+- [Introduction](Code-style#introduction)
 - IntelliJ
 
 ## Introduction
