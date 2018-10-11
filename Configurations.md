@@ -4,9 +4,9 @@ Back to [home](https://github.com/Technolords/microservice-mock/wiki)
 
 #### Index
 - [Introduction](Configurations#introduction)
-  - Properties
+  - [Properties](Configurations#properties)
   - Behaviour
-- [Overview](Configurations#overview)
+- [Properties overview](Configurations#overview)
 
 ## Introduction
 
@@ -25,10 +25,14 @@ For [Docker](Installations#docker) installations there is only one way:
 
 This section also explains how to configure the behaviour of micro service itself.
 
-## Overview
+## Properties overview
 
 The table below shows a list of available properties (sorted by alphabet). Note that the property needs
-a prefix of `-D` when used as system property.
+a prefix of `-D` when used as system property. Something like:
+
+```
+java -Dprops=/var/data/mock.properties -jar target/microservice-mock-x.y.z.jar
+```
 
 Property | Example value | Remarks
 ---------|---------------|--------
