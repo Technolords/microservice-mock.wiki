@@ -14,6 +14,15 @@ This page describes various ways of how to install (and/or deploy) the micro ser
 ## Java
 
 This is the simplest way, where all you need is a Java 8 runtime or higher. The jar file is self containing with
-all it's dependencies.
+all it's dependencies. An example without any parameters looks like:
+
+```
+java -jar target/microservice-mock-1.0.0.jar
+```
+
+Obviously, use the appropriate version.
 
 ## Docker
+
+In this case, the micro service is wrapped in a Docker container. For more details see:
+- https://hub.docker.com/r/technolords/mock/
