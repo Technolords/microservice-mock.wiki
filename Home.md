@@ -17,6 +17,7 @@ Reference | Remarks
 ----------|--------
 [Configurations](Configurations) | How to configure the micro service
 [Installations](Installations) | How to install and/or deploy the micro service
+[Logging](Logging) | How to configure logging
 [SMART Requirements](Requirements) | The functional requirements
 [Service discovery](Service-discovery) | How to register the micro service with a service discovery
 [UML Use cases](Use-cases) | The use cases associated with the concept (this wiki)
