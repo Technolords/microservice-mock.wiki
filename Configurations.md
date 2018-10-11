@@ -56,6 +56,7 @@ Currently supported:
 - Eureka
 
 See also:
+- https://github.com/Technolords/microservice-mock/wiki/Service-discovery
 
 ## XSD
 
