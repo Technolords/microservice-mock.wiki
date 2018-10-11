@@ -55,6 +55,35 @@ Currently supported:
 - Consul
 - Eureka
 
+It is possible to register at multiple service discoveries, for example:
+
+```xml
+<configurations xmlns="http://xsd.technolords.net">
+
+    <!--+
+        | Service registration (Registration and Eureka)
+        +-->
+    <service-registrations>
+        <registration registrar="CONSUL" address="192.168.10.14" port="8500">
+            <service address="192.168.10.10" port="9090" id="mock-1" name="mock-service" >
+                <health-check enabled="true" interval="60s" deregister-after="90m"/>
+            </service>
+        </registration>
+        <registration registrar="CONSUL" address="192.168.10.14" port="8500">
+            <service address="192.168.10.11" port="9090" id="mock-2" name="mock-service" >
+                <health-check enabled="true" interval="60s" deregister-after="90m"/>
+            </service>
+        </registration>
+        <registration registrar="EUREKA" address="localhost" port="8080">
+            <service address="192.168.10.10" port="9090" id="mock-1" name="mock-service" >
+                <!-- Renews -->
+            </service>
+        </registration>
+    </service-registrations>
+
+    ...
+```
+
 See also:
 - https://github.com/Technolords/microservice-mock/wiki/Service-discovery
 
