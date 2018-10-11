@@ -150,7 +150,7 @@ It is possible to register at multiple service discoveries, for example:
                 <health-check enabled="true" interval="60s" deregister-after="90m"/>
             </service>
         </registration>
-        <registration registrar="CONSUL" address="192.168.10.14" port="8500">
+        <registration registrar="CONSUL" address="192.168.10.15" port="8500">
             <service address="192.168.10.11" port="9090" id="mock-2" name="mock-service" >
                 <health-check enabled="true" interval="60s" deregister-after="90m"/>
             </service>
