@@ -8,7 +8,7 @@ Back to [home](https://github.com/Technolords/microservice-mock/wiki)
 - [Properties overview](Configurations#properties-overview)
 - [XML overview](Configurations#xml-overview)
   - [Configuration of `GET` requests](Configurations#configuration-of-get-requests)
-  - Configuration of `POST` requests
+  - [Configuration of `POST` requests](Configurations#configuration-of-post-requests)
   - [Configuration of service discoveries](Configurations#configuration-of-service-discoveries)
 - [XSD](Configurations#xsd)
 
