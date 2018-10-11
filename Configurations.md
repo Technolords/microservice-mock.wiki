@@ -4,7 +4,7 @@ Back to [home](https://github.com/Technolords/microservice-mock/wiki)
 
 #### Index
 - [Introduction](Configurations#introduction)
-- Overview
+- [Overview](Configurations#overview)
 
 ## Introduction
 
