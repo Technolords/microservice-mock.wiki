@@ -54,7 +54,7 @@ Currently supported Rest operations:
 
 Regardless of operation, the resource fetching can be altered with the following attributes:
 - delay, in milli seconds (example: `<resource delay="10000">mock/sample-post2.json</resource>`)
-- error-code with error-rate, as in HTTP return code and error percentage (example: <resource error-code="500" error-rate="50" ...)
+- error-code with error-rate, as in HTTP return code and error percentage (example: `<resource error-code="500" error-rate="50">mock/sample-post2.json</resource>`)
 
 ### Configuration of `GET` requests
 
