@@ -4,7 +4,7 @@ Back to [home](https://github.com/Technolords/microservice-mock/wiki)
 
 #### Index
 - [Introduction](Installations#introduction)
-- Java
+- [Java](Installations#java)
 - Docker
 
 ## Introduction
