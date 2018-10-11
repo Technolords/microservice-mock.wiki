@@ -57,6 +57,7 @@ Currently supported Http operations:
 Regardless of operation, the resource fetching can be altered with the following attributes:
 - delay, in milli seconds (example: `<resource delay="10000">mock/sample-post2.json</resource>`)
 - error-code with error-rate, as in HTTP return code and error percentage (example: `<resource error-code="500" error-rate="50">mock/sample-post2.json</resource>`)
+- content-type, which is similar to the mime-type, it defines the data type of the response. This defaults to `application/json`.
 
 If a request is made which does not match any url's (mappings) a 404 is returned.
 
