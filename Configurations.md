@@ -19,7 +19,7 @@ This section explains how and what can be configured:
 
 ### Properties
 
-For [Java](Installations#java) there are two ways:
+For [Java](Installations#java) installations there are two ways:
 - system properties
 - configuration file (requires a single system property, namely a ref (`props`) to the file)
 
