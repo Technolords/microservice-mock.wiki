@@ -40,6 +40,7 @@ Property | Example value | Remarks
 ---------|---------------|--------
 config | `/var/data/mock-configuration.xml` | Optional but recommended, the location of the configuration file of the micro service. If not provided, for demo purposes, the micro service falls back on a very simple embedded variant.
 data | `/var/data/mock` | Optional but recommended, the location of the root folder for the resource files. Similar to *config* the jar comes with embedded resources to support the demo, i.e. the fall back variant.
+log4j.configurationFile | `log4j2.xml` | Optional, use this to override the default logging configuration.
 port | `9999` | Optional, and defaults to 9090.
 props | `/var/data/mock.properties` | Optional but recommended, the location of the properties file.
 
