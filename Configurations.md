@@ -86,6 +86,10 @@ is not enforced and it means the last one wins (as it overwrites the previous in
 
 ### Configuration of `POST` requests
 
+Since version 1.6.0 the post requests can be made in XML as well as JSON.
+
+#### XML
+
 This is more complex as underwater `xpath` expressions are used in order to find out what matches.
 Note that namespaces are supported. Example:
 
@@ -126,6 +130,44 @@ Note that namespaces are supported. Example:
 ```
 
 When the message above is posted, the content of the file 'sample-post1.json' is cached and then returned.
+
+#### JSON
+
+This is more complex as underwater `jsonpath` expressions are used in order to find out what matches. Example:
+
+```xml
+    ...
+    <configuration type="POST" url="/json/1/get">
+        <resource-groups>
+            <resource-group>
+                <jsonpath><![CDATA[ $.sample.message[?(@.id == '1')] ]]></jsonpath>
+                <resource>mock/json/sample-post1.json</resource>
+            </resource-group>
+            <resource-group>
+                <jsonpath><![CDATA[ $.sample.message[?(@.id == '2')] ]]></jsonpath>
+                <resource>mock/json/sample-post2.json</resource>
+            </resource-group>
+        </resource-groups>
+    </configuration>
+    ...
+```
+
+... with for example the following posted message:
+
+```json
+{
+    "sample": {
+        "message": {
+            "id":"2"
+        }
+    }
+}
+```
+
+When the message above is posted, the content of the file 'sample-post2.json' is cached and then returned.
+
+Note that the microservice does not check whether the syntax of the jsonpath expression is correct. Best practise
+is to use the online validator for that first: https://jsonpath.herokuapp.com/
 
 ### Configuration of service discoveries
 
